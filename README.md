@@ -59,3 +59,4 @@ S3_BUCKET=...
 
 ## License
 MIT
+![Crypto dashboard](dashboard.png)
